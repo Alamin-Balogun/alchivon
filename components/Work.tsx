@@ -21,7 +21,10 @@ export function Work() {
       <div className="mt-10 grid gap-4 sm:grid-cols-2">
         {DEMOS.map((d, i) => (
           <Reveal key={d.slug} delay={i * 0.06}>
-            <Link href={`/work/${d.slug}`} className="group block">
+            <Link
+              href={`/work/${d.slug}`}
+              className="group block rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            >
               <Card className="h-full transition-transform duration-200 ease-out group-active:scale-[0.99]">
                 <div className="overflow-hidden rounded-xl">
                   <Image
