@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: oklch(0.14 0.005 250);
+  --color-surface: oklch(0.18 0.006 250);
+  --color-foreground: oklch(0.96 0.005 250);
+  --color-foreground-muted: oklch(0.68 0.01 250);
+  --color-accent: oklch(0.72 0.15 230);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* Entrance reveal. animation-fill-mode: both keeps content hidden during any
+   delay, then visible after — and if animations are disabled, the element
+   keeps its natural (visible) state, so content can never get stuck hidden. */
+.reveal {
+  animation: reveal-in 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    animation: none;
+  }
+}
