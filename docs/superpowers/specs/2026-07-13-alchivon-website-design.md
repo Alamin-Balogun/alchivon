@@ -82,7 +82,9 @@ structure doesn't change.
 Follows the owner-supplied **Interface Taste** design system, **calm-density
 profile** (Layer 0 physics + calm-density Layer 1). Key applications:
 
-- Dark zinc-scale surface, OKLCH-defined palette, **one accent color**.
+- Dark zinc-scale surface, OKLCH-defined palette, **one accent color: gold/amber**
+  (≈ `oklch(0.80 0.14 80)`, shades derived by moving L only) — "Alchivon" evokes
+  alchemy, and gold is distinctive where most dev agencies default to blue/violet.
 - Shadows-as-edges (inset top highlight on dark surfaces), never border utilities.
 - Concentric border radii (`outer = inner + padding`) everywhere elements nest.
 - Typography-first: `text-balance` titles, `text-pretty` body, `tabular-nums` on
