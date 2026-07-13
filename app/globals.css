@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: oklch(0.14 0.005 250);
+  --color-surface: oklch(0.18 0.006 250);
+  --color-foreground: oklch(0.96 0.005 250);
+  --color-foreground-muted: oklch(0.68 0.01 250);
+  --color-accent: oklch(0.72 0.15 230);
+  --color-accent-soft: oklch(0.62 0.13 230);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
