@@ -31,10 +31,11 @@ graduate into a page when real content exists).
 
 ## Homepage sections (in order)
 
-1. **Hero** — Alchivon wordmark top-left; nav is anchor links only (Work, Services,
-   Contact). One headline about building websites and apps that work, one quiet
-   subline, primary CTA **"Start a project"** (mailto link). Pure typography, no
-   imagery.
+1. **Hero** — Alchivon logo (AC monogram) top-left; nav is anchor links only (Work,
+   Services, Contact). One headline about building websites and apps that work, one
+   quiet subline, primary CTA **"Start a project"** (mailto link). The brand tagline
+   **"Innovate • Build • Elevate"** appears as a tracked-out caption. Pure typography,
+   no stock imagery.
 2. **Services** — 3–4 dense cards: Websites, Web apps, Mobile apps, Ongoing support.
    Two sentences each (what we build, what the client gets). Each card ends with the
    same "Start a project" link.
@@ -62,6 +63,16 @@ structure doesn't change.
 
 **404** — "Nothing here. ← Back home" in the same style.
 
+## Brand assets
+
+- Logo supplied by owner: `C:\Users\Hp\Documents\ALCHIVON\IMG-20260713-WA0014.jpg`
+  (AC monogram + "ALCHIVON" wordmark + "Innovate • Build • Elevate" tagline, cyan-on-
+  black). To be copied into `public/` during implementation; ideally traced to SVG
+  for crisp scaling, otherwise used as a high-res PNG with transparent background.
+- Tagline: **Innovate • Build • Elevate**
+- Wordmark style: wide letter-spaced geometric sans (match with a similar web font,
+  e.g. a geometric display face, since the exact logo font may not be licensed).
+
 ## Content model
 
 - All site copy and demo entries live in plain content files (one TypeScript/Markdown
@@ -82,9 +93,13 @@ structure doesn't change.
 Follows the owner-supplied **Interface Taste** design system, **calm-density
 profile** (Layer 0 physics + calm-density Layer 1). Key applications:
 
-- Dark zinc-scale surface, OKLCH-defined palette, **one accent color: gold/amber**
-  (≈ `oklch(0.80 0.14 80)`, shades derived by moving L only) — "Alchivon" evokes
-  alchemy, and gold is distinctive where most dev agencies default to blue/violet.
+- **Pure/near-black background** matching the logo (not zinc-gray), OKLCH-defined
+  palette, **one accent color: electric cyan-blue** taken from the logo
+  (≈ `oklch(0.72 0.15 230)`, shades derived by moving L only).
+- **Brand exception to the calm-density no-glow rule:** the logo mark carries its own
+  cyan glow — that is the brand's single identity flourish and is allowed. UI chrome
+  (buttons, cards, borders) stays glow-free per calm-density; glow lives only in the
+  logo and, at most, the one game-teaser delight moment.
 - Shadows-as-edges (inset top highlight on dark surfaces), never border utilities.
 - Concentric border radii (`outer = inner + padding`) everywhere elements nest.
 - Typography-first: `text-balance` titles, `text-pretty` body, `tabular-nums` on
