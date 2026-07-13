@@ -9,4 +9,11 @@ describe("Button", () => {
     expect(el.tagName).toBe("A");
     expect(el).toHaveAttribute("href", "mailto:x@y.com");
   });
+
+  it("renders a next/link anchor for internal links", () => {
+    render(<Button href="/work/x">View project</Button>);
+    const el = screen.getByText("View project");
+    expect(el.tagName).toBe("A");
+    expect(el).toHaveAttribute("href", "/work/x");
+  });
 });

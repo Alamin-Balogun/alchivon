@@ -33,7 +33,7 @@ export function Contact() {
         <Button href={mailtoStartProject()}>{SITE.ctaLabel}</Button>
         <button
           onClick={copyEmail}
-          className="inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm text-foreground-muted transition-colors hover:text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          className="inline-flex min-h-11 items-center gap-2 rounded-xl px-4 py-3 text-sm text-foreground-muted transition-colors hover:text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           {copied ? <Check size={15} /> : <Copy size={15} />}
           {copied ? "Copied" : SITE.email}

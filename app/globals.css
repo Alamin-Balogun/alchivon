@@ -6,7 +6,6 @@
   --color-foreground: oklch(0.96 0.005 250);
   --color-foreground-muted: oklch(0.68 0.01 250);
   --color-accent: oklch(0.72 0.15 230);
-  --color-accent-soft: oklch(0.62 0.15 230);
 }
 
 :root {
